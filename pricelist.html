@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | FUTURE Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .product-card:hover img { transform: scale(1.08); }
+    </style>
+</head>
+<body class="bg-[#fafafa] text-slate-900">
+
+    <nav class="sticky top-0 z-[100] bg-white/80 backdrop-blur-xl border-b border-slate-100 px-8 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-xl font-black tracking-tighter text-emerald-950">FUTURE.</span>
+            </a>
+            <a href="index.html" class="text-[10px] font-bold uppercase tracking-widest text-slate-400 hover:text-emerald-700 transition">← Back to Gallery</a>
+        </div>
+    </nav>
+
+    <section class="py-24 px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-24 text-center">
+                <h2 class="serif text-6xl mb-4">The Collection</h2>
+                <div class="h-1 w-20 bg-emerald-800 mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-400 uppercase tracking-[0.3em] text-[10px] font-bold">Curated Professional Fragrances</p>
+            </div>
+
+            <div class="mb-20">
+                <h3 class="serif text-3xl mb-10 italic">Signature Series (50ml)</h3>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="product-card group">
+                        <div class="aspect-[3/4] overflow-hidden rounded-[40px] mb-8 shadow-xl bg-white">
+                            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover transition duration-1000">
+                        </div>
+                        <div class="px-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold">Noir de Future</h4>
+                                <span class="text-lg font-light">Rp 450k</span>
+                            </div>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">Tobacco, Oud, & Black Pepper. Bold dan Karismatik.</p>
+                            <button class="w-full py-4 border border-emerald-950 text-emerald-950 rounded-full text-xs font-bold uppercase tracking-widest group-hover:bg-emerald-950 group-hover:text-white transition duration-500">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card group">
+                        <div class="aspect-[3/4] overflow-hidden rounded-[40px] mb-8 shadow-xl bg-white">
+                            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover transition duration-1000">
+                        </div>
+                        <div class="px-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold">Blanc Pure</h4>
+                                <span class="text-lg font-light">Rp 420k</span>
+                            </div>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">Bergamot, Sea Salt, & White Musk. Segar dan Bersih.</p>
+                            <button class="w-full py-4 border border-emerald-950 text-emerald-950 rounded-full text-xs font-bold uppercase tracking-widest group-hover:bg-emerald-950 group-hover:text-white transition duration-500">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card group">
+                        <div class="aspect-[3/4] overflow-hidden rounded-[40px] mb-8 shadow-xl bg-white">
+                            <img src="https://imrasasi.com/cdn/shop/files/HORIZON-1000x1000px-200-KB.png?v=1752470392&width=1000" class="w-full h-full object-cover transition duration-1000">
+                        </div>
+                        <div class="px-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold">Sage Horizon</h4>
+                                <span class="text-lg font-light">Rp 395k</span>
+                            </div>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">Clary Sage, Lavender, & Vetiver. Rileks dan Berwibawa.</p>
+                            <button class="w-full py-4 border border-emerald-950 text-emerald-950 rounded-full text-xs font-bold uppercase tracking-widest group-hover:bg-emerald-950 group-hover:text-white transition duration-500">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-emerald-950 rounded-[60px] p-16 text-white mb-20 relative overflow-hidden">
+                <div class="absolute right-0 bottom-0 opacity-10 pointer-events-none">
+                    <span class="serif text-[200px]">FUTURE</span>
+                </div>
+                <div class="grid lg:grid-cols-2 gap-16 items-center relative z-10">
+                    <div>
+                        <span class="text-xs font-bold tracking-[0.4em] text-emerald-400 uppercase mb-4 block">New Experience</span>
+                        <h3 class="serif text-5xl mb-6">Discovery Set</h3>
+                        <p class="text-emerald-100/60 mb-10 max-w-md">Tidak bisa memilih? Dapatkan 5 vial mini (5ml) dari semua koleksi terbaik kami untuk menentukan signature scent Anda.</p>
+                        <div class="text-3xl font-bold mb-10">Rp 185,000</div>
+                        <button class="px-10 py-4 bg-white text-emerald-950 rounded-full font-bold text-sm hover:scale-105 transition">Order Via WhatsApp</button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="h-48 bg-white/10 rounded-3xl backdrop-blur-sm border border-white/10"></div>
+                        <div class="h-48 bg-white/10 rounded-3xl backdrop-blur-sm border border-white/10 mt-8"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center bg-white">
+        <p class="text-[10px] font-bold uppercase tracking-[0.5em] text-slate-300">FUTURE PERFUME • Est. 2024</p>
+    </footer>
+
+</body>
+</html>
